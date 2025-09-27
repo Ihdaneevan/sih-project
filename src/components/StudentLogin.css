@@ -1,0 +1,179 @@
+/* StudentLogin.css */
+
+/* PAGE BACKGROUND */
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(to right, #6a11cb, #2575fc); /* gradient background */
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* WRAPPER for form + optional image */
+.register-wrapper {
+  display: flex;
+  width: 800px;
+  max-width: 95%;
+  background-color: #ffffff;
+  border-radius: 20px;
+  /* removed blur shadow */
+  box-shadow: none;
+  overflow: hidden;
+}
+
+/* LEFT: FORM */
+.register-container {
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+/* FORM TITLE */
+.register-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 0px;
+  color: #333;
+  text-align: center;
+}
+
+/* INPUT FIELDS */
+.register-container input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  /* removed glow */
+  box-shadow: none;
+}
+
+.register-container input:focus {
+  outline: none;
+  border-color: #2575fc;
+  /* removed glow */
+  box-shadow: none;
+}
+
+/* BUTTON */
+.register-container button {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: #6a11cb;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* removed shadow */
+  box-shadow: none;
+}
+
+.register-container button:hover {
+  background-color: #2575fc;
+}
+
+/* LOGIN LINK */
+.register-container .login-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.register-container .login-link span {
+  color: #2575fc;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.register-container .login-link span:hover {
+  color: #6a11cb;
+}
+
+/* OPTIONAL RIGHT IMAGE SECTION */
+.register-image {
+  flex: 1;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?fit=crop&w=800&q=80') no-repeat center center;
+  background-size: cover;
+  position: relative;
+}
+
+.register-container label,
+.form-step label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #000000; /* dark gray for visibility */
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* removed blur overlay */
+.register-image::before {
+  content: none;
+}
+
+.register-image .image-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  z-index: 2;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .register-wrapper {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .register-image {
+    height: 200px;
+  }
+}
+
+/* Login link */
+.login-link {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+  color: #000000;
+}
+
+.login-link span {
+  color: #50318a;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.login-link span:hover {
+  color: #683baf;
+}
+
+@media (max-width: 600px) {
+  .register-title {
+    font-size: 24px;
+  }
+
+  .register-container button {
+    font-size: 16px;
+  }
+}
